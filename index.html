@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- displays site properly based on user's device -->
+
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="./images/favicon-32x32.png"
+        />
+
+        <title>Frontend Mentor | Product preview card component</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet"
+        />
+        <link href="./output.css" rel="stylesheet" />
+    </head>
+    <body class="bg-[#f2ebe3ff] h-screen">
+        <div class="flex items-center justify-center h-full">
+            <div class="flex flex-wrap mx-4 md:mx-0">
+                <div class="md:w-80">
+                    <img
+                        class="w-full rounded-l-md hidden md:block"
+                        src="./images/image-product-desktop.jpg"
+                        alt="Product Image"
+                    />
+                    <img
+                        class="w-full rounded-tl-md rounded-tr-md block md:hidden"
+                        src="./images/image-product-mobile.jpg"
+                        alt="Product Image"
+                    />
+                </div>
+                <div
+                    class="bg-white px-6 py-8 md:py-0 md:w-72 flex flex-col items-start justify-evenly rounded-tr-none rounded-tl-none rounded-br-md rounded-bl-md md:rounded-tr-md md:rounded-br-md md:rounded-bl-none gap-5 md:gap-0"
+                >
+                    <span
+                        class="font-montserrat text-sm font-light opacity-80 tracking-[0.5rem]"
+                        >PERFUME</span
+                    >
+
+                    <h2 class="text-4xl font-bold font-fraunces">
+                        Gabrielle Essence Eau De Parfum
+                    </h2>
+                    <span class="text-[#1c232bff] font-normal opacity-80">
+                        A floral, solar and voluptuous interpretation composed
+                        by Olivier Polge, Perfumer-Creator for the House of
+                        CHANEL.
+                    </span>
+
+                    <div class="flex items-center gap-4">
+                        <span
+                            class="text-4xl font-bold font-fraunces text-[#3c8067ff]"
+                            >$149.99</span
+                        >
+                        <span class="font-light opacity-80 line-through"
+                            >$169.99</span
+                        >
+                    </div>
+
+                    <button
+                        class="bg-[#3c8067ff] text-white py-3 px-4 rounded-[6px] flex items-center gap-2 w-full justify-center hover:bg-[#1b4133ff] font-semibold text-sm cursor-pointer"
+                    >
+                        <img src="./images/icon-cart.svg" alt="Cart Icon" />
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="attribution text-center">
+            Challenge by
+            <a
+                href="https://www.frontendmentor.io?ref=challenge"
+                target="_blank"
+                class="text-[#3c8067ff]"
+                >Frontend Mentor</a
+            >. Coded by
+            <a
+                href="https://github.com/RamchandaniSahil"
+                class="text-[#3c8067ff]"
+                >Sahil Ramchandani</a
+            >.
+        </div>
+    </body>
+</html>
